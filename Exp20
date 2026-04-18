@@ -1,0 +1,21 @@
+import numpy as np
+
+# taking input
+arr = list(map(int, input("Enter numbers separated by space: ").split()))
+data = np.array(arr)
+
+# calculations
+mean = np.mean(data)
+median = np.median(data)
+std = np.std(data)
+var = np.var(data)
+
+# correlation (with itself just for demo)
+corr = np.corrcoef(data, data)
+
+# output
+print("Mean:", mean)
+print("Median:", median)
+print("Standard Deviation:", std)
+print("Variance:", var)
+print("Correlation Coefficient:\n", corr)
